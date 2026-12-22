@@ -1,7 +1,7 @@
-# Privacy Policy — ThreadVault
+# ThreadVault Privacy Policy
 
 **Last updated:** December 22, 2026  
-**Extension:** ThreadVault — Export Messages to PDF for Facebook™  
+**Extension:** ThreadVault: Export Chats & Messages to PDF for Facebook™  
 **Developer:** ThreadVault (`https://github.com/orchivhq/threadvault-support`)
 
 ## 1. Summary
@@ -17,13 +17,9 @@ When you explicitly use ThreadVault, the extension processes the following data 
 - **Imported Meta Backups (ZIP / JSON / HTML):** Files you drop into ThreadVault Studio are parsed in browser memory and never uploaded anywhere.
 - **Local Vault (`IndexedDB` & `chrome.storage.local`):** Captured and imported conversations, active tab state, and extension preferences are stored locally in your Chrome profile so you can resume reviewing or exporting later. You can delete individual chats or wipe everything anytime using **Clear Vault** inside ThreadVault Studio (or by uninstalling the extension).
 
-## 3. Data We Do NOT Collect
+## 3. Data We Do Not Collect
 
-- No account creation or login
-- No analytics, telemetry, cookies, or tracking scripts
-- No ad networks or data brokers
-- No server uploads of message text, sender names, photos, videos, audio, or PDFs
-- No access to tabs outside `facebook.com/messages/*`
+ThreadVault does not require an account, run analytics or tracking scripts, connect to ad networks or data brokers, upload message text or media to external servers, or access browser tabs outside `facebook.com/messages/*`.
 
 ## 4. Permissions & Why They Are Required
 
@@ -34,11 +30,11 @@ When you explicitly use ThreadVault, the extension processes the following data 
 
 ## 5. User-Initiated Diagnostics & Bug Reports
 
-If you click **Report Issue** or **Save DOM structure**, ThreadVault generates a **zero-PII diagnostic summary** containing only aggregate counts, extension version, browser summary, issue codes, and anonymized structural layout metadata (personal text, names, filenames, numeric chat IDs, and images are scrubbed). Nothing is sent automatically — you choose whether to copy, download, or submit it on GitHub.
+If you click **Report Issue** or **Save anonymized page layout**, ThreadVault generates a **zero-PII diagnostic summary** containing only aggregate counts, extension version, browser summary, issue codes, and anonymized structural layout metadata (personal text, names, filenames, numeric chat IDs, and images are scrubbed). Nothing is sent automatically. You choose whether to copy, download, or submit the report on GitHub.
 
 ## 6. Future Optional Paid Licensing
 
-ThreadVault v1.1.0 is launched **100% free with zero external payment or license-server calls**. If a future optional Pro tier is introduced (e.g., via Dodo Payments or Gumroad), this policy will remain true for all chat data: only a user-entered license key would ever be sent to the payment provider's validation endpoint to verify activation.
+ThreadVault v1.1.0 is launched free with no external payment or license-server calls. If a future optional Pro tier is introduced (e.g., via Dodo Payments or Gumroad), this policy will remain true for all chat data: only a user-entered license key would ever be sent to the payment provider's validation endpoint to verify activation.
 
 ## 7. Contact
 
