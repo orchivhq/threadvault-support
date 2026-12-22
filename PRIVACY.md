@@ -25,16 +25,16 @@ ThreadVault does not require an account, run analytics or tracking scripts, conn
 
 - **`activeTab`:** Checks whether the active tab is an open `facebook.com/messages` conversation when you click the toolbar icon.
 - **`scripting`:** Injects the local capture script into an already-open `facebook.com/messages` tab when you click **Capture**, so you do not have to refresh the page after installing.
-- **`storage`:** Stores local preferences, active workspace thread ID, and (when paid tiers are enabled in a future release) local license activation state.
+- **`storage`:** Stores local preferences, active workspace thread ID, and optional local Pro license activation state.
 - **`host_permissions` (`https://www.facebook.com/messages/*`, `https://web.facebook.com/messages/*`, `https://m.facebook.com/messages/*`, `https://*.fbcdn.net/*`, `https://*.fbsbx.com/*`):** Reads visible message DOM rows on your open chat only when initiated by you and fetches displayed media into local base64 bytes for offline exports.
 
 ## 5. User-Initiated Diagnostics & Bug Reports
 
-If you click **Report Issue** or **Save anonymized page layout**, ThreadVault generates a **zero-PII diagnostic summary** containing only aggregate counts, extension version, browser summary, issue codes, and anonymized structural layout metadata (personal text, names, filenames, numeric chat IDs, and images are scrubbed). Nothing is sent automatically. You choose whether to copy, download, or submit the report on GitHub.
+If you click **Report Issue** or **Save anonymized page layout**, ThreadVault generates a **zero-PII diagnostic summary** containing only total counts, extension version, browser summary, issue codes, and anonymized structural layout metadata (personal text, names, filenames, numeric chat IDs, and images are scrubbed). Nothing is sent automatically. You choose whether to copy, download, or submit the report on GitHub.
 
-## 6. Future Optional Paid Licensing
+## 6. Optional Pro Licensing
 
-ThreadVault v1.1.0 is launched free with no external payment or license-server calls. If a future optional Pro tier is introduced (e.g., via Dodo Payments or Gumroad), this policy will remain true for all chat data: only a user-entered license key would ever be sent to the payment provider's validation endpoint to verify activation.
+Free previews (up to 50 messages per export) make zero external payment or license-server requests. If you purchase an optional ThreadVault Pro license key via Gumroad (`https://threadvault.gumroad.com/l/License`) and enter it inside the extension, ThreadVault sends **only the license key and product identifier** to Gumroad's public verification endpoint (`https://api.gumroad.com/v2/licenses/verify`) to confirm that the key is valid and not refunded. Your activation status is then stored locally in `chrome.storage.local`. Zero conversation text, participant names, attachments, or account details are ever sent to Gumroad or any other server.
 
 ## 7. Contact
 
