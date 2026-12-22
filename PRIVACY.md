@@ -2,7 +2,8 @@
 
 **Last updated:** December 22, 2026  
 **Extension:** ThreadVault: Export Chats & Messages to PDF for Facebook™  
-**Developer:** ThreadVault (`https://github.com/orchivhq/threadvault-support`)
+**Developer:** ThreadVault (`https://orchivhq.github.io/threadvault/`)  
+**Canonical Policy Page:** `https://orchivhq.github.io/threadvault/privacy/`
 
 ## 1. Summary
 
