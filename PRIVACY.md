@@ -1,6 +1,6 @@
 # ThreadVault Privacy Policy
 
-**Last updated:** December 22, 2026  
+**Last updated:** December 23, 2026  
 **Extension:** ThreadVault: Export Chats & Messages to PDF for Facebook™  
 **Developer:** ThreadVault (`https://orchivhq.github.io/threadvault/`)  
 **Canonical Policy Page:** `https://orchivhq.github.io/threadvault/privacy/`
@@ -24,10 +24,12 @@ ThreadVault does not require an account, run analytics or tracking scripts, conn
 
 ## 4. Permissions & Why They Are Required
 
-- **`activeTab`:** Checks whether the active tab is an open `facebook.com/messages` conversation when you click the toolbar icon.
-- **`scripting`:** Injects the local capture script into an already-open `facebook.com/messages` tab when you click **Capture**, so you do not have to refresh the page after installing.
+ThreadVault requests **zero mandatory website permissions at install time**:
+
+- **`activeTab`:** Grants temporary access to the active `facebook.com/messages` tab strictly when you click the ThreadVault toolbar icon.
+- **`scripting`:** Injects the local capture script on demand into that active `facebook.com/messages` tab when you inspect or click **Capture This Chat**.
 - **`storage`:** Stores local preferences, active workspace thread ID, and optional local Pro license activation state.
-- **`host_permissions` (`https://www.facebook.com/messages/*`, `https://web.facebook.com/messages/*`, `https://m.facebook.com/messages/*`, `https://*.fbcdn.net/*`, `https://*.fbsbx.com/*`):** Reads visible message DOM rows on your open chat only when initiated by you and fetches displayed media into local base64 bytes for offline exports.
+- **`optional_host_permissions` (`https://*.fbcdn.net/*`, `https://*.fbsbx.com/*`, `https://www.facebook.com/messages/*`, `https://web.facebook.com/messages/*`, `https://m.facebook.com/messages/*`):** Requested only at runtime if you choose to save chat photos and files locally during live capture so links do not expire inside offline PDF, HTML, or ZIP exports. Users converting offline Meta backup ZIPs never need to grant website permissions.
 
 ## 5. User-Initiated Diagnostics & Bug Reports
 
